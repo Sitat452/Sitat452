@@ -18,7 +18,7 @@
 
 ## 🧑‍💻 About Me
 
-I'm an IT student and software developer based in **Ruiru, Kenya**, passionate about engineering software, building digital products, and solving real-world problems through technology.
+I'm a software developer based in **Ruiru, Kenya**, passionate about engineering software, building digital products, and solving real-world problems through technology.
 
 I enjoy working across the stack, from designing user interfaces to developing backend services, managing databases, and deploying applications.
 
